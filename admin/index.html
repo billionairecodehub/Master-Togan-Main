@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=0.8, minimum-scale=0.8, maximum-scale=0.8, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Master Togan — Admin</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://i.postimg.cc/7ZMv3vCX/Mt-get-In-Withgame-Favicon-Img.png"
+    />
+    <!-- CSS -->
+    <link rel="stylesheet" href="font.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/posts.css" />
+    <link rel="stylesheet" href="css/quests.css" />
+    <link rel="stylesheet" href="css/content.css" />
+    <link rel="stylesheet" href="css/stats.css" />
+    <link rel="stylesheet" href="css/settings.css" />
+    <link rel="stylesheet" href="css/users.css" />
+    <link rel="stylesheet" href="css/sales.css" />
+    <link rel="stylesheet" href="css/content-pages.css" />
+    <link rel="stylesheet" href="../css/universal-modal.css" />
+  </head>
+  <body>
+    <!-- Login Screen -->
+    <div class="admin-login">
+      <div class="login-brand">
+        <div class="login-label">get In With game Admin</div>
+        <div class="login-title">Master<br />Togan</div>
+      </div>
+      <div class="login-form">
+        <input
+          type="password"
+          class="login-input"
+          id="login-pin"
+          placeholder="Enter Your Pin"
+          maxlength="8"
+          inputmode="numeric"
+        />
+        <div class="login-error" id="login-error"></div>
+        <button class="login-btn" id="login-btn">Enter</button>
+      </div>
+    </div>
+
+    <!-- Admin Layout (hidden until login) -->
+    <div class="admin-layout" style="display: none">
+      <header class="admin-header">
+        <div class="admin-header-left">
+          <div class="admin-header-avatar">
+            <img
+              id="admin-header-profile-img"
+              src="https://i.postimg.cc/nhdyR4kF/Mt-Profile-Fallback-Img.png"
+              alt="Profile"
+            />
+          </div>
+          <div class="admin-header-info">
+            <div class="admin-header-name">Master Togan</div>
+            <!-- <div class="admin-header-label">Admin</div> -->
+          </div>
+        </div>
+        <!-- <div class="admin-header-brand">get In With game</div> -->
+        <!-- Keep hidden logout for JS reference -->
+        <button
+          class="admin-logout-btn"
+          id="admin-logout"
+          style="display: none"
+        >
+          Logout
+        </button>
+      </header>
+
+      <!-- Pages loaded by appindex.js -->
+      <main class="admin-main"></main>
+
+      <footer class="admin-footer">
+        <div class="admin-footer-wrapper">
+          <div class="admin-nav-item active" data-admin-nav="dashboard">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/52K2DkvP/Mt-Admin-Bar-Icon-Home.png"
+                alt="Home"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Home</div>
+          </div>
+          <div class="admin-nav-item" data-admin-nav="content">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/c1cZVbG0/Mt-Admin-Bar-Board-Icon.png"
+                alt="Content"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Content</div>
+          </div>
+          <div class="admin-nav-item" data-admin-nav="users">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/fLwYKPsB/Mt-Admin-Users-Icon.png"
+                alt="Users"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Users</div>
+          </div>
+          <!-- <div class="admin-nav-item" data-admin-nav="sales">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/504qPvbz/Mt-Admin-Bar-Stats-Icon-Quest.png"
+                alt="Sales"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Sales</div>
+          </div> -->
+          <div class="admin-nav-item" data-admin-nav="stats">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/rFm67yJV/Mt-Admin-Bar-Icon-Stats.png"
+                alt="Stats"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Stats</div>
+          </div>
+          <div class="admin-nav-item" data-admin-nav="settings">
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/RFR8b2JB/Mt-Admin-Bar-Icon-Settings.png"
+                alt="Settings"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Settings</div>
+          </div>
+          <!-- Preserved (hidden): old nav items for posts/quests -->
+          <div
+            class="admin-nav-item"
+            data-admin-nav="posts"
+            style="display: none"
+          >
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/DZknTVzm/Mt-Admin-Bar-Icon-Post.png"
+                alt="Posts"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Posts</div>
+          </div>
+          <div
+            class="admin-nav-item"
+            data-admin-nav="quests"
+            style="display: none"
+          >
+            <div class="admin-nav-icon">
+              <img
+                src="https://i.postimg.cc/261CZPjm/Mt-Admin-Bar-Icon-Quest.png"
+                alt="Quests"
+                class="admin-nav-img"
+              />
+            </div>
+            <div class="admin-nav-label">Quests</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Redirect Page for Tablet & Desktop -->
+    <div class="redirect-page">
+      <div class="redirect-container">
+        <div class="redirect-title">Admin Panel</div>
+        <div class="redirect-text">
+          Please use a mobile device to access the admin panel
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+      emailjs.init("Fqk76Goc02oUIhWSJ");
+    </script>
+    <script src="../shared/universal-modal.js"></script>
+    <script src="appindex.js"></script>
+  </body>
+</html>

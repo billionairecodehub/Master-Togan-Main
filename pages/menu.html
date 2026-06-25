@@ -1,0 +1,380 @@
+<div class="menu-page">
+  <div class="menu-wrapper">
+    <div class="menu-home">
+      <!-- ── Store Hero Header ── -->
+      <div class="store-hero">
+        <!-- <div class="store-hero-icon-wrap">
+          <img
+            src="https://i.postimg.cc/fTScffcM/Mtogan-Store-Hero-Icon.png"
+            alt="Store"
+            class="store-hero-icon"
+          />
+        </div> -->
+        <div class="store-hero-main">store</div>
+      </div>
+
+      <header class="menu-header">
+        <div class="menu-abc-block">
+          <div class="abc-title active" data-category="apps">Apps</div>
+          <div class="abc-title" data-category="books">Books</div>
+          <div class="abc-title" data-category="circle">Circle</div>
+        </div>
+
+        <div class="menu-search-bar">
+          <img
+            src="https://i.postimg.cc/657Zv49g/Mtogan-Search-Icon.png"
+            alt="Search"
+            class="search-icon"
+          />
+          <input
+            type="text"
+            class="menu-search-input"
+            placeholder="Search Apps"
+          />
+          <img
+            src="https://i.postimg.cc/yd6S3BXr/Mt-Filter-Icon.png"
+            alt="Filter"
+            class="filter-icon"
+          />
+        </div>
+      </header>
+
+      <main class="menu-main">
+        <!-- ── APPS PANEL ─────────────────────── -->
+        <div class="menu-panel" data-panel="apps" id="apps-panel"></div>
+
+        <!-- ── BOOKS PANEL ─────────────────────── -->
+        <div
+          class="menu-panel"
+          data-panel="books"
+          id="books-panel"
+          style="display: none"
+        ></div>
+
+        <!-- ── CIRCLE PANEL ─────────────────────── -->
+        <div
+          class="menu-panel"
+          data-panel="circle"
+          id="circle-panel"
+          style="display: none"
+        ></div>
+      </main>
+    </div>
+    <!-- /.menu-home -->
+
+    <!-- ── App Detail Panel ── -->
+    <div class="menu-app-panel" id="panel-app">
+      <div class="menu-app-panel-scroll">
+        <!-- Topbar -->
+        <div class="circle-panel-topbar">
+          <button class="circle-panel-back app-panel-back" id="app-panel-back">
+            <img
+              src="https://i.postimg.cc/dtNjQWhf/App-Mode-Back-Icon.png"
+              alt="Back"
+            />
+          </button>
+          <div class="circle-panel-topbar-box">
+            <div class="circle-panel-topbar-meta">
+              <div class="circle-panel-topbar-label" id="app-topbar-label">
+                Apps
+              </div>
+              <div class="circle-panel-topbar-name" id="app-topbar-name">
+                Store
+              </div>
+            </div>
+            <img
+              id="app-topbar-img"
+              src=""
+              alt=""
+              class="circle-panel-topbar-img"
+            />
+          </div>
+        </div>
+
+        <!-- White content board -->
+        <div class="circle-content-board">
+          <!-- Hero row: icon left, details right -->
+          <div class="app-board-hero">
+            <img id="app-board-img" src="" alt="" class="app-board-icon" />
+            <div class="app-board-details">
+              <div class="app-board-name" id="app-board-name">Store</div>
+              <div class="app-board-platform" id="app-board-platform">Apps</div>
+              <div class="app-board-version" id="app-board-version">v1.0</div>
+            </div>
+          </div>
+
+          <!-- App Visual -->
+          <div class="circle-board-section">
+            <div class="circle-section-label">App Visual</div>
+            <div class="app-visual-strip">
+              <img id="app-visual-1" src="" alt="" class="app-visual-img" />
+              <img id="app-visual-2" src="" alt="" class="app-visual-img" />
+            </div>
+          </div>
+
+          <!-- About -->
+          <div class="circle-board-section" id="app-about-section">
+            <div class="circle-section-label">About</div>
+            <p class="app-body-text" id="app-short-text"></p>
+          </div>
+
+          <!-- App Description -->
+          <div class="circle-board-section" id="app-desc-section">
+            <div class="circle-section-label">App Description</div>
+            <p class="app-body-text" id="app-desc-text"></p>
+          </div>
+
+          <!-- App Note -->
+          <div class="circle-board-section" id="app-note-section">
+            <div class="circle-section-label">App Note</div>
+            <p class="app-body-text" id="app-notes-text"></p>
+          </div>
+
+          <!-- Heart counter -->
+          <div class="circle-heart-row">
+            <button class="circle-heart-btn" id="app-heart-btn">
+              <img
+                src="https://i.postimg.cc/T2589b1S/Mt-Profile-Circle-Page-Like-Icon.png"
+                alt="Like"
+                class="circle-heart-icon"
+              />
+              <span id="app-heart-count">+0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CTA Button -->
+        <button class="panel-cta" id="app-panel-cta">
+          Visit <span id="app-cta-name">Store</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ── Book Detail Panel ── -->
+    <div class="menu-book-panel" id="panel-book">
+      <div class="menu-book-panel-scroll">
+        <!-- Topbar -->
+        <div class="circle-panel-topbar">
+          <button
+            class="circle-panel-back book-panel-back"
+            id="book-panel-back"
+          >
+            <img
+              src="https://i.postimg.cc/dtNjQWhf/App-Mode-Back-Icon.png"
+              alt="Back"
+            />
+          </button>
+          <div class="circle-panel-topbar-box">
+            <div class="circle-panel-topbar-meta">
+              <div class="circle-panel-topbar-label" id="book-topbar-label">
+                Books
+              </div>
+              <div class="circle-panel-topbar-name" id="book-topbar-name">
+                Frame Control
+              </div>
+            </div>
+            <img
+              id="book-topbar-img"
+              src=""
+              alt=""
+              class="circle-panel-topbar-img"
+            />
+          </div>
+        </div>
+
+        <!-- White content board -->
+        <div class="circle-content-board">
+          <!-- Book Images -->
+          <div class="circle-board-section">
+            <div class="circle-section-label">Book Images</div>
+            <div class="app-visual-strip">
+              <img id="book-visual-1" src="" alt="" class="app-visual-img" />
+              <img id="book-visual-2" src="" alt="" class="app-visual-img" />
+            </div>
+          </div>
+
+          <!-- Book Title -->
+          <div class="circle-board-section">
+            <div class="circle-section-label">Book Title</div>
+            <div class="book-content-title" id="book-content-title"></div>
+          </div>
+
+          <!-- Book Description -->
+          <div class="circle-board-section" id="book-desc-section">
+            <div class="circle-section-label">Book Description</div>
+            <p class="book-content-text" id="book-desc-text"></p>
+          </div>
+
+          <!-- Book Key Points -->
+          <div class="circle-board-section" id="book-kp-section">
+            <div class="circle-section-label">Book Key Points</div>
+            <div class="book-keypoints-list" id="book-keypoints-list"></div>
+          </div>
+
+          <!-- Book Merit -->
+          <div class="circle-board-section" id="book-merit-section">
+            <div class="circle-section-label">Book Merit</div>
+            <p class="book-content-text" id="book-merit-text"></p>
+          </div>
+
+          <!-- Book Detail — platforms -->
+          <div class="circle-board-section" id="book-detail-section">
+            <div class="circle-section-label">Book Detail</div>
+            <div class="book-detail-list" id="book-detail-list"></div>
+          </div>
+
+          <!-- Book Notes -->
+          <div class="circle-board-section" id="book-notes-section">
+            <div class="circle-section-label">Book Notes</div>
+            <p class="book-content-text" id="book-notes-text"></p>
+          </div>
+
+          <!-- Heart counter -->
+          <div class="circle-heart-row">
+            <button class="circle-heart-btn" id="book-heart-btn">
+              <img
+                src="https://i.postimg.cc/T2589b1S/Mt-Profile-Circle-Page-Like-Icon.png"
+                alt="Like"
+                class="circle-heart-icon"
+              />
+              <span id="book-heart-count">+0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CTA Area: cover image + button -->
+        <div class="book-cta-area">
+          <img id="book-cta-cover" src="" alt="" class="book-cta-cover-img" />
+          <button class="panel-cta" id="book-panel-cta">
+            Get <span id="book-cta-name">Frame Control</span>
+            <span id="book-cta-price-wrap">
+              ~ <span id="book-cta-price"></span
+            ></span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Circle Detail Panel ── -->
+    <div class="menu-circle-panel" id="panel-circle">
+      <div class="menu-circle-panel-scroll">
+        <!-- Topbar -->
+        <div class="circle-panel-topbar">
+          <button class="circle-panel-back" id="circle-panel-back">
+            <img
+              src="https://i.postimg.cc/dtNjQWhf/App-Mode-Back-Icon.png"
+              alt="Back"
+            />
+          </button>
+          <div class="circle-panel-topbar-box">
+            <div class="circle-panel-topbar-meta">
+              <div class="circle-panel-topbar-label" id="circle-topbar-label">
+                Circle
+              </div>
+              <div class="circle-panel-topbar-name" id="circle-topbar-name">
+                Female Thoughts
+              </div>
+            </div>
+            <img
+              id="circle-topbar-img"
+              src="https://i.postimg.cc/508MnvsH/image.png"
+              alt=""
+              class="circle-panel-topbar-img"
+            />
+          </div>
+        </div>
+
+        <!-- Content board -->
+        <div class="circle-content-board">
+          <!-- Hero row: icon left, details right -->
+          <div class="circle-board-hero-row">
+            <img
+              id="circle-board-img"
+              src="https://i.postimg.cc/508MnvsH/image.png"
+              alt=""
+              class="circle-hero-img"
+            />
+            <div class="circle-hero-details">
+              <div class="circle-board-category" id="circle-board-category">
+                Romance
+              </div>
+              <div class="circle-board-name" id="circle-board-name">
+                Female Thoughts
+              </div>
+              <div class="circle-platform-badge" id="circle-board-platform">
+                X
+              </div>
+            </div>
+          </div>
+
+          <!-- About -->
+          <div class="circle-board-section">
+            <div class="circle-section-label">About</div>
+            <div class="circle-section-text" id="circle-board-about">
+              The thoughts from female minds.
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div class="circle-board-section">
+            <div class="circle-section-label">Description</div>
+            <div class="circle-desc-list">
+              <div class="circle-desc-item">
+                <img
+                  src="https://i.postimg.cc/HW9jSh6N/Mt-Menu-Circle-List-Icon.png"
+                  alt=""
+                  class="circle-desc-icon"
+                />
+                <span
+                  >Learn Clear Insights on Female Thoughts in Dating World</span
+                >
+              </div>
+              <div class="circle-desc-item">
+                <img
+                  src="https://i.postimg.cc/HW9jSh6N/Mt-Menu-Circle-List-Icon.png"
+                  alt=""
+                  class="circle-desc-icon"
+                />
+                <span>Develop More Effective Communication Strategies</span>
+              </div>
+              <div class="circle-desc-item">
+                <img
+                  src="https://i.postimg.cc/HW9jSh6N/Mt-Menu-Circle-List-Icon.png"
+                  alt=""
+                  class="circle-desc-icon"
+                />
+                <span
+                  >Gain Direct Insights into Female Perspectives on Dating</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Heart counter -->
+          <div class="circle-heart-row">
+            <button class="circle-heart-btn" id="circle-heart-btn">
+              <img
+                src="https://i.postimg.cc/T2589b1S/Mt-Profile-Circle-Page-Like-Icon.png"
+                alt="Like"
+                class="circle-heart-icon"
+              />
+              <span id="circle-heart-count">+0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <a
+          class="circle-panel-cta-link"
+          id="circle-panel-cta"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Check Out <span id="circle-cta-name">Female Thoughts</span> on
+          <span id="circle-cta-platform">X</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

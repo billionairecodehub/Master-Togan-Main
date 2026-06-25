@@ -1,0 +1,52 @@
+﻿/* ── Content Page (Apps, Books, Circles) ── */
+.content-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0 !important; /* header + section areas handle their own padding */
+}
+
+.content-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Pinned badge */
+.pinned-badge {
+  font-size: 9px;
+  background: rgba(255, 204, 0, 0.12);
+  color: rgba(255, 204, 0, 0.85);
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-left: 8px;
+  letter-spacing: 0.3px;
+  vertical-align: middle;
+}
+
+.content-list-rating {
+  font-size: 11px;
+  color: rgba(107, 158, 255, 0.4);
+}
+
+.content-list-rating span {
+  color: rgba(255, 204, 0, 0.7);
+}
+
+.content-list-price {
+  font-size: 12px;
+  color: rgba(107, 158, 255, 0.6);
+  font-weight: 400;
+}
+
+/* ── Responsive — Desktop (1024px+) ── */
+@media (min-width: 1024px) {
+  .content-page {
+    padding: 0;
+  }
+
+  .content-grid {
+    gap: 12px;
+  }
+}

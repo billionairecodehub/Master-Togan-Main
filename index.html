@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <base href="/" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=0.8, minimum-scale=0.8, maximum-scale=0.8, user-scalable=no, viewport-fit=cover"
+    />
+    <title>get In With game | get In With game</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://i.postimg.cc/7ZMv3vCX/Mt-get-In-Withgame-Favicon-Img.png"
+    />
+
+    <!-- ── Open Graph (Facebook, LinkedIn, WhatsApp, Discord, etc.) ── -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Master Togan" />
+    <meta property="og:url" content="https://master-t.vercel.app" />
+    <meta property="og:title" content="Master Togan — get In With game" />
+    <meta
+      property="og:description"
+      content="Apps, books, circles and insights from Master Togan. Get In With game."
+    />
+    <meta
+      property="og:image"
+      content="https://i.postimg.cc/MKjVMnJR/get-In-with-game-web-card.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Master Togan — get In With game" />
+
+    <!-- ── Twitter / X Card ── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://master-t.vercel.app" />
+    <meta name="twitter:title" content="Master Togan — get In With game" />
+    <meta
+      name="twitter:description"
+      content="Apps, books, circles and insights from Master Togan. Get In With game."
+    />
+    <meta
+      name="twitter:image"
+      content="https://i.postimg.cc/MKjVMnJR/get-In-with-game-web-card.png"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="font.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/profile.css" />
+    <link rel="stylesheet" href="css/user-profile.css" />
+    <link rel="stylesheet" href="css/noti.css" />
+    <link rel="stylesheet" href="css/feed.css" />
+    <link rel="stylesheet" href="css/quest.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/block.css" />
+    <link rel="stylesheet" href="css/universal-modal.css" />
+
+    <!-- ── Service Worker: register early so offline fallback is ready ── -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("/sw.js", { scope: "/" })
+          .catch(function () {
+            /* non-fatal — app works without SW */
+          });
+      }
+    </script>
+
+    <style>
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 11000;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--gradient-bg-global);
+        transition:
+          opacity 0.22s ease,
+          visibility 0.22s ease;
+      }
+
+      #boot-splash.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      .boot-splash-inner {
+        text-align: center;
+        color: rgba(233, 241, 255, 0.95);
+        font-family: "Gellix", sans-serif;
+      }
+
+      .boot-splash-logo {
+        color: rgba(245, 250, 255, 0.96);
+        font-size: clamp(72px, 22vw, 108px);
+        font-weight: 600;
+        line-height: 0.7;
+        letter-spacing: -10px;
+        text-align: center;
+        background: linear-gradient(
+          160deg,
+          #e8e8e8 0%,
+          #b8b8b8 50%,
+          #888888 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        padding-bottom: 30px;
+        padding-right: 10px;
+        animation: authTransitionPulse 0.9s ease-out both;
+      }
+
+      .boot-splash-sub {
+        margin-top: 8px;
+        font-size: 11px;
+        font-weight: 400;
+        color: rgba(189, 206, 238, 0.4);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="boot-splash" aria-live="polite">
+      <div class="boot-splash-inner">
+        <div class="boot-splash-logo">
+          get In <br />With <br />
+          game
+        </div>
+        <div class="boot-splash-sub">Loading...</div>
+      </div>
+    </div>
+
+    <!-- Mobile Layout -->
+    <div class="mobile-layout">
+      <header class="header" style="display: none">
+        <div class="header-wrapper">
+          <div class="header-profile">
+            <div class="header-profile-avatar">
+              <img
+                id="header-profile-img"
+                src="https://i.postimg.cc/nhdyR4kF/Mt-Profile-Fallback-Img.png"
+                alt="Profile"
+              />
+            </div>
+          </div>
+          <div class="header-title">get In With game</div>
+          <div class="header-menu">
+            <div class="header-noti-btn" id="header-noti-btn">
+              <img
+                src="https://i.postimg.cc/5tHhvgFc/Mt-Notification-Icon.png"
+                alt="Notifications"
+                class="header-menu-icon"
+              />
+              <div class="noti-nav-dot" id="noti-nav-dot"></div>
+            </div>
+            <div class="header-noti-btn" id="header-user-btn">
+              <img
+                id="header-menu-icon"
+                src="https://i.postimg.cc/ncpWyckP/Mtogan-User-Profile-Icon.png"
+                alt="Menu"
+                class="header-menu-icon"
+              />
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Pages loaded by appindex.js -->
+      <main class="main"></main>
+
+      <footer class="footer" style="display: none">
+        <div class="footer-wrapper">
+          <!-- Home -->
+          <div class="nav-item" data-nav="home">
+            <img
+              src="https://i.postimg.cc/SsQ818XM/Home-Bar.png"
+              alt="Home"
+              class="nav-icon"
+            />
+            <div class="nav-label">Home</div>
+          </div>
+          <!-- Feed -->
+          <div class="nav-item" data-nav="feed">
+            <div class="nav-icon-wrap" style="position: relative">
+              <img
+                src="https://i.postimg.cc/XJRZSDQ0/Mt-Feed-Icon.png"
+                alt="Feed"
+                class="nav-icon"
+              />
+              <div class="feed-nav-dot" id="feed-nav-dot"></div>
+            </div>
+            <div class="nav-label">Feed</div>
+          </div>
+          <!-- Quest -->
+          <div class="nav-item" data-nav="Quest">
+            <div class="nav-icon-wrap" style="position: relative">
+              <img
+                src="https://i.postimg.cc/261CZPjm/Mt-Admin-Bar-Icon-Quest.png"
+                alt="Quest"
+                class="nav-icon"
+              />
+              <div class="quest-nav-dot" id="quest-nav-dot"></div>
+            </div>
+            <div class="nav-label">Quest</div>
+          </div>
+          <!-- Block -->
+          <div class="nav-item" data-nav="block">
+            <div class="nav-icon-wrap" style="position: relative">
+              <img
+                src="https://i.postimg.cc/xTYDWHSN/Mstogan-Block-Icon.png"
+                alt="Block"
+                class="nav-icon"
+              />
+              <div class="block-nav-dot" id="block-nav-dot"></div>
+            </div>
+            <div class="nav-label">Block</div>
+          </div>
+          <!-- Store -->
+          <div class="nav-item" data-nav="menu">
+            <div class="nav-icon-wrap" style="position: relative">
+              <img
+                src="https://i.postimg.cc/pL6fmqSd/Mtogan-menu-store-Icon.png"
+                alt="About"
+                class="nav-icon"
+              />
+              <div
+                class="store-nav-dot"
+                id="store-nav-dot"
+                style="display: none"
+              ></div>
+            </div>
+            <div class="nav-label">Store</div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script>
+      emailjs.init("Fqk76Goc02oUIhWSJ");
+    </script>
+    <script src="shared/security.js"></script>
+    <script src="shared/universal-modal.js"></script>
+    <script src="appindex.js"></script>
+  </body>
+</html>

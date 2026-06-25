@@ -1,0 +1,2449 @@
+<div class="admin-page content-page" data-admin-page="content">
+  <!-- Content header: title + back to section board -->
+  <div class="content-header">
+    <div class="content-title-row">
+      <div class="content-title" id="content-title">Content</div>
+      <button
+        type="button"
+        class="content-sections-back"
+        id="content-sections-back"
+        style="display: none"
+        aria-label="Back to sections"
+      >
+        <img
+          src="https://i.postimg.cc/dtNjQWhf/App-Mode-Back-Icon.png"
+          alt="Back"
+        />
+      </button>
+    </div>
+  </div>
+  <div class="content-sections-board" id="content-sections-board">
+    <div class="content-sections-group">
+      <div class="content-sections-label">Posts</div>
+      <div class="content-sections-grid">
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="feed"
+        >
+          <img
+            src="https://i.postimg.cc/DZknTVzm/Mt-Admin-Bar-Icon-Post.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Feed</div>
+        </button>
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="quest"
+        >
+          <img
+            src="https://i.postimg.cc/261CZPjm/Mt-Admin-Bar-Icon-Quest.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Quest</div>
+        </button>
+      </div>
+    </div>
+
+    <div class="content-sections-group">
+      <div class="content-sections-label">Block</div>
+      <div class="content-sections-grid">
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="stories"
+        >
+          <img
+            src="https://i.postimg.cc/Pq8kZmsT/MT-Admin-Home-Stories-Icon.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Stories</div>
+        </button>
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="updates"
+        >
+          <img
+            src="https://i.postimg.cc/nz4bSphy/MT-Admin-Home-Updates-Icon.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Updates</div>
+        </button>
+        <button type="button" class="content-section-board" data-section="poll">
+          <img
+            src="https://i.postimg.cc/Vs9mDBSv/MT-Admin-Home-Poll-Icon.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Poll</div>
+        </button>
+      </div>
+    </div>
+
+    <div class="content-sections-group">
+      <div class="content-sections-label">Menu</div>
+      <div class="content-sections-grid">
+        <button type="button" class="content-section-board" data-section="apps">
+          <img
+            src="https://i.postimg.cc/dVVs7kVR/MT-Admin-Home-Apps-Icon.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Apps</div>
+        </button>
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="books"
+        >
+          <img
+            src="https://i.postimg.cc/SsCk0cDV/MT-Admin-Home-Books-Icon.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Books</div>
+        </button>
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="circle"
+        >
+          <img
+            src="https://i.postimg.cc/T3Bpp4Pz/Mt-Admin-Q-Icon-Circle.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Circle</div>
+        </button>
+      </div>
+    </div>
+
+    <div class="content-sections-group">
+      <div class="content-sections-label">Content</div>
+      <div class="content-sections-grid">
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="editprofile"
+        >
+          <img
+            src="https://i.postimg.cc/Hk6F2q5p/Mt-Admin-Q-Icon-Profile.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Edit Profile</div>
+        </button>
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="subscribers"
+        >
+          <img
+            src="https://i.postimg.cc/28hz0S8y/Mt-Admin-Q-Icon-Manage.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Subscribers</div>
+        </button>
+      </div>
+    </div>
+
+    <div class="content-sections-group">
+      <div class="content-sections-label">Notification</div>
+      <div class="content-sections-grid">
+        <button
+          type="button"
+          class="content-section-board"
+          data-section="notifications"
+        >
+          <img
+            src="https://i.postimg.cc/fybwHcLG/Mt-Admin-Q-Icon-Noti.png"
+            alt=""
+            class="content-section-board-icon"
+          />
+          <div class="content-section-board-name">Notifications</div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="content-section-tabs"
+    id="content-section-tabs"
+    style="display: none"
+  >
+    <!-- Populated dynamically by content.js -->
+  </div>
+
+  <!-- Section: Apps -->
+  <div class="content-section-area" id="content-area-apps">
+    <div class="cs-page" id="cs-apps-view" style="display: none">
+      <div class="content-grid" id="content-apps"></div>
+    </div>
+    <div class="cs-page" id="cs-apps-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Apps</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">App Name</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-apps-name"
+            placeholder="App Name"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Platform</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-apps-platform"
+            placeholder="Web App"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Version</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-apps-version"
+            placeholder="App Version"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Icon Url</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-apps-icon" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Click to upload &middot; Max 3MB &middot; 512&times;512
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Visual Url</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-apps-visual1" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Visual 1 &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-apps-visual2" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Visual 2 &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App About</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-apps-about"
+            placeholder="About App"
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Description</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-apps-desc"
+            placeholder="App Description"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">App Notes</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-apps-notes"
+            placeholder="App Notes"
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <input type="hidden" id="cs-apps-edit-id" />
+        <div class="cs-field">
+          <div class="cs-field-label">App CTA URL</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-apps-cta-url"
+            placeholder="Direct link when Visit button is tapped"
+          />
+        </div>
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-apps-send">
+            Publish App
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-apps-draft-btn">
+            Draft App
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-apps-cancel">
+            Cancel App
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-apps-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Apps</span>
+      </div>
+      <div class="cs-list" id="cs-apps-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-apps-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Apps</span>
+      </div>
+      <div class="cs-list" id="cs-apps-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Books -->
+  <div
+    class="content-section-area"
+    id="content-area-books"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-books-view" style="display: none">
+      <div class="content-grid" id="content-books"></div>
+    </div>
+    <div class="cs-page" id="cs-books-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Books</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Book Name</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-name"
+            placeholder="Book Title"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Description</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-books-desc"
+            placeholder="Book Description"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Key Points</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-kp-1"
+            placeholder="Book Key points ~ 1"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-kp-2"
+            placeholder="Book Key points ~ 2"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-kp-3"
+            placeholder="Book Key points ~ 3"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-kp-4"
+            placeholder="Book Key points ~ 4"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-kp-5"
+            placeholder="Book Key points ~ 5"
+            style="margin-top: 6px"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Merit</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-books-merit"
+            placeholder="Book Merit"
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Platform</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-1"
+            placeholder="Book Platform ~ 1 [e.g Available on Selar]"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-url-1"
+            placeholder="Enter Platform ~ 1 URL"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-2"
+            placeholder="Book Platform ~ 2 [e.g Available on Gumroad]"
+            style="margin-top: 14px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-url-2"
+            placeholder="Enter Platform ~ 2 URL"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-3"
+            placeholder="Book Platform ~ 3 [e.g Available on Payhip]"
+            style="margin-top: 14px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-detail-url-3"
+            placeholder="Enter Platform ~ 3 URL"
+            style="margin-top: 6px"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Notes</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-books-notes"
+            placeholder="Book Notes"
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Pricing</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-books-price"
+            placeholder="Book Pricing [e.g. $12.99]"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Book Visual Images</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-books-icon" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Book Icon &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-books-visual1" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Visual 1 &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-books-visual2" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Visual 2 &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-books-ctacover" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                CTA Cover &middot; Click to upload &middot; Max 3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <div class="cs-upload-row">
+            <input
+              type="text"
+              class="cs-field-input"
+              id="cs-books-cta-url"
+              placeholder="Book CTA URL (e.g. https://...)"
+            />
+          </div>
+        </div>
+        <input type="hidden" id="cs-books-edit-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-books-send">
+            Publish Book
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-books-draft-btn">
+            Draft Book
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-books-cancel">
+            Cancel Book
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-books-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Books</span>
+      </div>
+      <div class="cs-list" id="cs-books-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-books-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Books</span>
+      </div>
+      <div class="cs-list" id="cs-books-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Circles -->
+  <div
+    class="content-section-area"
+    id="content-area-circle"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-circle-view" style="display: none">
+      <div class="content-grid" id="content-circles"></div>
+    </div>
+    <div class="cs-page" id="cs-circle-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Circle</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Circle Name</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-name"
+            placeholder="Circle Name"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Circle Category</div>
+          <div class="cs-cat-select-wrap" id="cs-circle-cat-wrap">
+            <button
+              type="button"
+              class="cs-cat-select-trigger"
+              id="cs-circle-cat-trigger"
+            >
+              <span class="cs-cat-select-label" id="cs-circle-cat-display"
+                >Select A Category</span
+              >
+              <span class="cs-cat-select-chevron"></span>
+            </button>
+            <div
+              class="cs-cat-select-dropdown"
+              id="cs-circle-cat-dropdown"
+              style="display: none"
+            ></div>
+          </div>
+          <input type="hidden" id="cs-circle-category" value="" />
+          <div
+            id="cs-circle-new-cat-row"
+            style="display: none; margin-top: 6px"
+          >
+            <input
+              type="text"
+              class="cs-field-input"
+              id="cs-circle-new-cat"
+              placeholder="Create A New Category"
+            />
+          </div>
+          <div class="cs-cat-mgmt-row">
+            <span class="cs-cat-mgmt-hint" id="cs-circle-cat-del-hint"
+              >Select a category, then tap Delete to remove it</span
+            >
+            <button
+              type="button"
+              class="cs-cat-del-btn"
+              id="cs-circle-cat-del-btn"
+            >
+              Delete
+            </button>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Circle Platform</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-platform"
+            placeholder="e.g. X"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Circle About</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-circle-about"
+            placeholder="About this Circle"
+            style="min-height: 90px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Circle Features</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-feat-1"
+            placeholder="Circle Features ~ 1"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-feat-2"
+            placeholder="Circle Features ~ 2"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-feat-3"
+            placeholder="Circle Features ~ 3"
+            style="margin-top: 6px"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Circle Image</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-circle-icon" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">Click to upload &middot; Max 3MB</div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <input type="hidden" id="cs-circle-edit-id" />
+        <div class="cs-field">
+          <div class="cs-field-label">Circle CTA URL</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-circle-url"
+            placeholder="Direct link for Check Out button"
+          />
+        </div>
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-circle-send">
+            Add Circle
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-circle-draft-btn">
+            Draft Circle
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-circle-cancel">
+            Cancel Circle
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-circle-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Circle</span>
+      </div>
+      <div class="cs-list" id="cs-circle-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-circle-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Circle</span>
+      </div>
+      <div class="cs-list" id="cs-circle-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Feed -->
+  <div
+    class="content-section-area"
+    id="content-area-feed"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-feed-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Feed</span>
+      </div>
+      <div class="cs-view-list" id="cs-feed-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-feed-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">New Feed</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Subject</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-subject"
+            placeholder="Post Subject"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Body</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-feed-body"
+            placeholder="Post Content"
+            style="min-height: 200px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 1</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t1-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t1-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 2</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t2-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t2-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 3</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t3-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t3-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 4</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t4-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t4-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 5</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t5-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t5-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 6</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t6-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t6-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 7</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t7-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t7-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 8</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t8-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t8-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 9</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t9-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t9-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Thread ~ 10</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-t10-title"
+            placeholder="Thread Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-feed-t10-body"
+            placeholder="Thread Subtitle"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Cta Button</div>
+          <div class="cs-cta-type-row" id="cs-feed-cta-type-row">
+            <button type="button" class="cs-cta-type-btn" data-cta-type="apps">
+              Apps
+            </button>
+            <button type="button" class="cs-cta-type-btn" data-cta-type="books">
+              Books
+            </button>
+            <button
+              type="button"
+              class="cs-cta-type-btn"
+              data-cta-type="circle"
+            >
+              Circle
+            </button>
+          </div>
+          <select
+            class="cs-field-select"
+            id="cs-feed-cta-select"
+            style="display: none; margin-top: 8px"
+          ></select>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-feed-cta-display"
+            readonly
+            placeholder="Get Frame Control ~ $14.45"
+            style="margin-top: 6px"
+          />
+        </div>
+        <input type="hidden" id="cs-feed-edit-id" />
+        <input type="hidden" id="cs-feed-cta-type-val" />
+        <input type="hidden" id="cs-feed-cta-item-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-feed-send">
+            Send Feed
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-feed-draft-btn">
+            Draft Feed
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-feed-cancel">
+            Cancel Feed
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-feed-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Feed</span>
+      </div>
+      <div class="cs-list" id="cs-feed-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-feed-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Feed</span>
+      </div>
+      <div class="cs-list" id="cs-feed-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Quest -->
+  <div
+    class="content-section-area"
+    id="content-area-quest"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-quest-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Quest</span>
+      </div>
+      <div class="cs-view-list" id="cs-quest-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-quest-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">New Quest</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Image</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-quest-img" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">Upload Quest Image</div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Subject</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-subject"
+            placeholder="Quest Subject"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 1</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t1-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t1-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 2</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t2-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t2-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 3</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t3-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t3-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 4</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t4-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t4-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 5</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t5-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t5-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 6</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t6-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t6-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 7</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t7-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t7-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 8</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t8-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t8-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 9</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t9-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t9-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Solution Thread ~ 10</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-t10-title"
+            placeholder="Thread Notes Title"
+          /><textarea
+            class="cs-field-textarea"
+            id="cs-quest-t10-body"
+            placeholder="Thread Notes"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <input type="hidden" id="cs-quest-edit-id" />
+        <div class="cs-field">
+          <div class="cs-field-label">Key Takeaway</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-quest-takeaway"
+            placeholder="The key takeaway from this quest..."
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Recommendation</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-quest-recommendation"
+            placeholder="Describe why you recommend this resource..."
+            style="min-height: 80px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">CTA</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-quest-cta-img" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">Upload Quest Book Image</div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+          <select
+            class="cs-field-select"
+            id="cs-quest-cta-select"
+            style="margin-top: 8px"
+          ></select>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-quest-cta-display"
+            readonly
+            placeholder="Get Frame Control ~ $14.45"
+            style="margin-top: 6px"
+          />
+        </div>
+        <input type="hidden" id="cs-quest-cta-type-val" />
+        <input type="hidden" id="cs-quest-cta-item-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-quest-send">
+            Send Quest
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-quest-draft-btn">
+            Draft Quest
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-quest-cancel">
+            Cancel Quest
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-quest-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Quest</span>
+      </div>
+      <div class="cs-list" id="cs-quest-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-quest-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Quest</span>
+      </div>
+      <div class="cs-list" id="cs-quest-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Stories -->
+  <div
+    class="content-section-area"
+    id="content-area-stories"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-stories-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Stories</span>
+      </div>
+      <div class="cs-view-list" id="cs-stories-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-stories-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Stories</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Label</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-label"
+            placeholder="e.g. Wild, Romance, Adventure"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Subject</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-subject"
+            placeholder="Story Title"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Story Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-stories-body"
+            placeholder="Start Story Content"
+            style="min-height: 320px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Lessons &amp; Takeaways</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-lesson-1"
+            placeholder="Lessons &amp; Takeaways ~ 1"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-lesson-2"
+            placeholder="Lessons &amp; Takeaways ~ 2"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-lesson-3"
+            placeholder="Lessons &amp; Takeaways ~ 3"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-lesson-4"
+            placeholder="Lessons &amp; Takeaways ~ 4"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-stories-lesson-5"
+            placeholder="Lessons &amp; Takeaways ~ 5"
+            style="margin-top: 6px"
+          />
+        </div>
+        <input type="hidden" id="cs-stories-edit-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-stories-send">
+            Send Story
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-stories-draft-btn">
+            Draft Story
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-stories-cancel">
+            Cancel Story
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-stories-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Stories</span>
+      </div>
+      <div class="cs-list" id="cs-stories-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-stories-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Stories</span>
+      </div>
+      <div class="cs-list" id="cs-stories-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Updates -->
+  <div
+    class="content-section-area"
+    id="content-area-updates"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-updates-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Updates</span>
+      </div>
+      <div class="cs-view-list" id="cs-updates-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-updates-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Updates</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Subject</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-updates-subject"
+            placeholder="Updates Title"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Update Category</div>
+          <div class="cs-cat-select-wrap" id="cs-updates-cat-wrap">
+            <button
+              type="button"
+              class="cs-cat-select-trigger"
+              id="cs-updates-cat-trigger"
+            >
+              <span class="cs-cat-select-label" id="cs-updates-cat-display"
+                >Select Category</span
+              >
+              <span class="cs-cat-select-chevron"></span>
+            </button>
+            <div
+              class="cs-cat-select-dropdown"
+              id="cs-updates-cat-dropdown"
+              style="display: none"
+            ></div>
+          </div>
+          <input type="hidden" id="cs-updates-category" value="" />
+          <div id="cs-updates-new-cat-wrap" style="display: none">
+            <input
+              type="text"
+              class="cs-field-input"
+              id="cs-updates-new-category"
+              placeholder="New Category Name"
+              style="margin-top: 6px"
+            />
+          </div>
+          <div class="cs-cat-mgmt-row">
+            <span class="cs-cat-mgmt-hint" id="cs-updates-cat-del-hint"
+              >Select a category, then tap Delete to remove it</span
+            >
+            <button
+              type="button"
+              class="cs-cat-del-btn"
+              id="cs-updates-cat-del-btn"
+            >
+              Delete
+            </button>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Updates Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-updates-content-1"
+            placeholder="Update Contents"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Updates Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-updates-content-2"
+            placeholder="Update Contents"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Updates Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-updates-content-3"
+            placeholder="Update Contents"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Updates Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-updates-content-4"
+            placeholder="Update Contents"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Updates Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-updates-content-5"
+            placeholder="Update Contents"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">CTA</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-updates-cta-title"
+            placeholder="Enter Btn Text Title"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-updates-cta-url"
+            placeholder="Enter Link Destination URL"
+            style="margin-top: 6px"
+          />
+        </div>
+        <input type="hidden" id="cs-updates-edit-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-updates-send">
+            Send Updates
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-updates-draft-btn">
+            Draft Updates
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-updates-cancel">
+            Cancel Updates
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-updates-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Updates</span>
+      </div>
+      <div class="cs-list" id="cs-updates-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-updates-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Updates</span>
+      </div>
+      <div class="cs-list" id="cs-updates-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Poll -->
+  <div
+    class="content-section-area"
+    id="content-area-poll"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-poll-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Poll</span>
+      </div>
+      <div class="cs-view-list" id="cs-poll-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-poll-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Poll</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Subject</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-question"
+            placeholder="Poll Question Title"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Poll Content</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-answer-1"
+            placeholder="Poll Answer ~ 1"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-answer-2"
+            placeholder="Poll Answer ~ 2"
+            style="margin-top: 6px"
+          />
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-answer-3"
+            placeholder="Poll Answer ~ 3"
+            style="margin-top: 6px"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">End Date</div>
+          <div class="cs-poll-duration-row" id="cs-poll-duration-row">
+            <button type="button" class="cs-poll-dur-btn active" data-dur="24">
+              24hr
+            </button>
+            <button type="button" class="cs-poll-dur-btn" data-dur="48">
+              48hr
+            </button>
+            <button type="button" class="cs-poll-dur-btn" data-dur="72">
+              72hr
+            </button>
+          </div>
+          <input type="hidden" id="cs-poll-ends-at" value="24" />
+        </div>
+        <input type="hidden" id="cs-poll-edit-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-poll-send">
+            Create Poll
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-poll-draft-btn">
+            Draft Poll
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-poll-cancel">
+            Cancel Poll
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-poll-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Poll</span>
+      </div>
+      <div class="cs-list" id="cs-poll-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-poll-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Poll</span>
+      </div>
+      <div class="cs-list" id="cs-poll-manage-list"></div>
+    </div>
+    <div class="cs-page" id="cs-poll-why" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Why</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Post</span>
+      </div>
+      <div class="cs-form">
+        <input type="hidden" id="cs-poll-why-poll-id" />
+        <div class="cs-field">
+          <div class="cs-field-label">Image</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-poll-why-image" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">Click to upload &middot; Max 3MB</div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-body"
+            placeholder="Enter Why Content"
+            style="min-height: 100px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why Thread</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-why-t1-title"
+            placeholder="Enter Why Thread Title"
+          />
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-t1-body"
+            placeholder="Enter Why Thread Content"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why Thread</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-why-t2-title"
+            placeholder="Enter Why Thread Title"
+          />
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-t2-body"
+            placeholder="Enter Why Thread Content"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why Thread</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-why-t3-title"
+            placeholder="Enter Why Thread Title"
+          />
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-t3-body"
+            placeholder="Enter Why Thread Content"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why Thread</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-why-t4-title"
+            placeholder="Enter Why Thread Title"
+          />
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-t4-body"
+            placeholder="Enter Why Thread Content"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Why Thread</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-poll-why-t5-title"
+            placeholder="Enter Why Thread Title"
+          />
+          <textarea
+            class="cs-field-textarea"
+            id="cs-poll-why-t5-body"
+            placeholder="Enter Why Thread Content"
+            style="min-height: 80px; margin-top: 6px"
+          ></textarea>
+        </div>
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-poll-why-send">
+            Send Post
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-poll-why-draft">
+            Draft Post
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-poll-why-cancel">
+            Clear Post
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Section: Notifications -->
+  <div
+    class="content-section-area"
+    id="content-area-notifications"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-notifications-view" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">View</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Notifications</span>
+      </div>
+      <div class="cs-view-list" id="cs-notifications-view-list"></div>
+    </div>
+    <div class="cs-page" id="cs-notifications-create" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Create</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Notification</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Notification Title</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-noti-title"
+            placeholder="Notification Title"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Notification Content</div>
+          <textarea
+            class="cs-field-textarea"
+            id="cs-noti-body"
+            placeholder="Notification Message"
+            style="min-height: 180px"
+          ></textarea>
+        </div>
+        <input type="hidden" id="cs-noti-edit-id" />
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-publish" id="cs-noti-send">
+            Send Notification
+          </button>
+          <button type="button" class="cs-btn-draft" id="cs-noti-draft-btn">
+            Draft Notification
+          </button>
+          <button type="button" class="cs-btn-cancel" id="cs-noti-cancel">
+            Cancel Notification
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-notifications-draft" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Draft</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Notifications</span>
+      </div>
+      <div class="cs-list" id="cs-notifications-draft-list"></div>
+    </div>
+    <div class="cs-page" id="cs-notifications-manage" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Manage</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Notifications</span>
+      </div>
+      <div class="cs-list" id="cs-notifications-manage-list"></div>
+    </div>
+  </div>
+  <!-- Section: Edit Profile -->
+  <div
+    class="content-section-area"
+    id="content-area-editprofile"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-editprofile-details" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Details</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Profile</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Display Name</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-name"
+            placeholder="Master Togan"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Profile Image</div>
+          <div class="cs-img-widget">
+            <input type="text" id="cs-profile-img" style="display: none" />
+            <input
+              type="file"
+              accept="image/*"
+              class="cs-img-file-input"
+              style="display: none"
+            />
+            <div class="cs-image-upload" role="button" tabindex="0">
+              <div class="cs-image-preview">
+                <img
+                  src="https://i.postimg.cc/d0Cmsk4W/Mt-Admin-Image-Upload-Icon.png"
+                  alt="Upload"
+                  class="cs-upload-placeholder-icon"
+                />
+              </div>
+              <div class="cs-image-hint">
+                Profile &amp; Feed image &middot; Click to upload &middot; Max
+                3MB
+              </div>
+            </div>
+            <div class="cs-upload-status"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Mentorship Price</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-price"
+            placeholder="e.g. $120/month"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Phone</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-phone"
+            placeholder="+1 234 567 8900"
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Phone</div>
+          <div class="cs-toggle-row">
+            <div>
+              <div class="cs-toggle-label">Show Call Button</div>
+              <div class="cs-toggle-sublabel">
+                Display the call button on profile
+              </div>
+            </div>
+            <div class="cs-toggle" id="cs-call-toggle"></div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Email</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-email"
+            placeholder="contact@mastertogan.com"
+          />
+        </div>
+        <div class="cs-actions">
+          <button
+            type="button"
+            class="cs-btn-save"
+            id="cs-profile-details-save"
+          >
+            Save Details
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-editprofile-cta" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">CTA</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Profile</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Mentorship URL</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-mentorship-url"
+            placeholder="https://..."
+          />
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">X (Twitter) URL</div>
+          <input
+            type="text"
+            class="cs-field-input"
+            id="cs-profile-x-url"
+            placeholder="https://x.com/..."
+          />
+        </div>
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-save" id="cs-profile-cta-save">
+            Save CTA
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-editprofile-message" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Message</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Profile</span>
+      </div>
+      <div class="cs-form">
+        <div class="cs-field">
+          <div class="cs-field-label">Daily Message Limit</div>
+          <div class="cs-stepper">
+            <button type="button" class="cs-stepper-btn" id="cs-msg-dec">
+              −
+            </button>
+            <div class="cs-stepper-value" id="cs-msg-val">5</div>
+            <button type="button" class="cs-stepper-btn" id="cs-msg-inc">
+              +
+            </button>
+            <div class="cs-stepper-unit">msgs/day</div>
+          </div>
+        </div>
+        <div class="cs-field">
+          <div class="cs-field-label">Messaging Status</div>
+          <div class="cs-toggle-row">
+            <div>
+              <div class="cs-toggle-label">Allow Messages</div>
+              <div class="cs-toggle-sublabel">Users can send you messages</div>
+            </div>
+            <div class="cs-toggle" id="cs-msg-toggle"></div>
+          </div>
+        </div>
+        <div class="cs-actions">
+          <button type="button" class="cs-btn-save" id="cs-profile-msg-save">
+            Save Message Settings
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="cs-page" id="cs-editprofile-about" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">About</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Profile</span>
+      </div>
+      <div class="cs-about-list" id="cs-about-list"></div>
+      <div style="padding: 12px 24px 8px">
+        <button type="button" class="cs-add-section-btn" id="cs-about-add">
+          + Add Section
+        </button>
+      </div>
+      <div style="padding: 8px 24px 28px">
+        <button type="button" class="cs-btn-save" id="cs-profile-about-save">
+          Save About
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Section: Subscribers -->
+  <div
+    class="content-section-area"
+    id="content-area-subscribers"
+    style="display: none"
+  >
+    <div class="cs-page" id="cs-subscribers-all" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">All</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Subscribers</span>
+      </div>
+      <div class="cs-subs-header">
+        <span></span><span class="cs-subs-count" id="cs-subs-count">0</span>
+      </div>
+      <div class="cs-list" id="cs-subs-all-list"></div>
+    </div>
+    <div class="cs-page" id="cs-subscribers-stats" style="display: none">
+      <div class="cs-title">
+        <span class="cs-title-action">Stats</span
+        ><span class="cs-title-sep">|</span
+        ><span class="cs-title-name">Subscribers</span>
+      </div>
+      <div class="cs-sub-stats-cards">
+        <div class="cs-sub-stat-card">
+          <div class="cs-sub-stat-number" id="cs-subs-total">0</div>
+          <div class="cs-sub-stat-label">Total</div>
+        </div>
+        <div class="cs-sub-stat-card">
+          <div class="cs-sub-stat-number" id="cs-subs-today">0</div>
+          <div class="cs-sub-stat-label">Today</div>
+        </div>
+      </div>
+      <div class="cs-sub-alpha-section" style="margin-top: 16px">
+        <div class="cs-sub-alpha-header">A – Z Breakdown</div>
+        <div id="cs-subs-alpha"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- App Form Modal -->
+<div class="admin-modal" id="modal-app">
+  <div class="admin-modal-header">
+    <div class="admin-modal-title" id="modal-app-title">New App</div>
+    <button class="admin-modal-close" id="modal-app-close">✕</button>
+  </div>
+  <div class="admin-modal-body">
+    <input type="hidden" id="app-edit-id" />
+    <div class="admin-field">
+      <div class="admin-field-label">Name</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-name"
+        placeholder="App name"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Platform</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-platform"
+        placeholder="e.g. Web App"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Version</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-version"
+        placeholder="e.g. v1.0"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Alpha Letter</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-letter"
+        placeholder="e.g. M"
+        maxlength="1"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Icon URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-img"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Visual Image URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-visual"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">CTA Image URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-ctaimg"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Short Description</div>
+      <textarea
+        class="admin-field-textarea"
+        id="app-short"
+        placeholder="Brief description..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Full Description</div>
+      <textarea
+        class="admin-field-textarea"
+        id="app-desc"
+        placeholder="Full app description..."
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-rating"
+        placeholder="e.g. 4.4"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating Count</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="app-ratingcount"
+        placeholder="e.g. 188"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating Text</div>
+      <textarea
+        class="admin-field-textarea"
+        id="app-ratingtext"
+        placeholder="Rating description..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field-checkbox">
+      <input type="checkbox" id="app-pinned" />
+      <label for="app-pinned">Pinned (Top Recommended)</label>
+    </div>
+    <button class="admin-save-btn" id="save-app-btn">Save App</button>
+    <button class="admin-delete-btn" id="delete-app-btn" style="display: none">
+      Delete App
+    </button>
+  </div>
+</div>
+
+<!-- Book Form Modal -->
+<div class="admin-modal" id="modal-book">
+  <div class="admin-modal-header">
+    <div class="admin-modal-title" id="modal-book-title">New Book</div>
+    <button class="admin-modal-close" id="modal-book-close">✕</button>
+  </div>
+  <div class="admin-modal-body">
+    <input type="hidden" id="book-edit-id" />
+    <div class="admin-field">
+      <div class="admin-field-label">Title</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-name"
+        placeholder="Book title"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Price</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-price"
+        placeholder="e.g. $29.01"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Icon URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-img"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Visual Image URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-visual"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">CTA Image URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-ctaimg"
+        placeholder="https://..."
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Short Description</div>
+      <textarea
+        class="admin-field-textarea"
+        id="book-short"
+        placeholder="Brief description..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Full Description</div>
+      <textarea
+        class="admin-field-textarea"
+        id="book-desc"
+        placeholder="Full book description..."
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Key Points</div>
+      <textarea
+        class="admin-field-textarea"
+        id="book-keypoints"
+        placeholder="Key points (one per line)..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-rating"
+        placeholder="e.g. 4.6"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating Count</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-ratingcount"
+        placeholder="e.g. 3,240"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating Platforms</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="book-ratingplatforms"
+        placeholder="e.g. Gumroad, Selar, Payhip"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Rating Text</div>
+      <textarea
+        class="admin-field-textarea"
+        id="book-ratingtext"
+        placeholder="Rating description..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field-checkbox">
+      <input type="checkbox" id="book-pinned" />
+      <label for="book-pinned">Pinned (Book of the Week)</label>
+    </div>
+    <button class="admin-save-btn" id="save-book-btn">Save Book</button>
+    <button class="admin-delete-btn" id="delete-book-btn" style="display: none">
+      Delete Book
+    </button>
+  </div>
+</div>
+
+<!-- Circle Form Modal -->
+<div class="admin-modal" id="modal-circle">
+  <div class="admin-modal-header">
+    <div class="admin-modal-title" id="modal-circle-title">New Circle</div>
+    <button class="admin-modal-close" id="modal-circle-close">✕</button>
+  </div>
+  <div class="admin-modal-body">
+    <input type="hidden" id="circle-edit-id" />
+    <div class="admin-field">
+      <div class="admin-field-label">Name</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="circle-name"
+        placeholder="Circle name"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Category</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="circle-category"
+        placeholder="e.g. Masculine World"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Platform</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="circle-platform"
+        placeholder="e.g. X"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">About</div>
+      <textarea
+        class="admin-field-textarea"
+        id="circle-about"
+        placeholder="About this circle..."
+        style="min-height: 60px"
+      ></textarea>
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Image URL</div>
+      <input
+        type="text"
+        class="admin-field-input"
+        id="circle-img"
+        placeholder="https://..."
+      />
+    </div>
+    <button class="admin-save-btn" id="save-circle-btn">Save Circle</button>
+    <button
+      class="admin-delete-btn"
+      id="delete-circle-btn"
+      style="display: none"
+    >
+      Delete Circle
+    </button>
+  </div>
+</div>

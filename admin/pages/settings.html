@@ -1,0 +1,99 @@
+<div class="admin-page settings-page" data-admin-page="settings">
+  <div class="admin-page-title">Settings</div>
+  <div class="admin-page-subtitle">Admin preferences</div>
+
+  <!-- Security -->
+  <div class="settings-group">
+    <div class="settings-group-title">Security</div>
+    <div class="settings-row" id="settings-change-pin">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Change PIN</div>
+        <div class="settings-row-desc">Update your admin access code</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+  </div>
+
+  <!-- Data -->
+  <div class="settings-group">
+    <div class="settings-group-title">Data</div>
+    <div class="settings-row" id="settings-export">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Export Data</div>
+        <div class="settings-row-desc">Download all content as JSON</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+    <div class="settings-row" id="settings-export-subscribers">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Export Subscribers</div>
+        <div class="settings-row-desc">Download subscriber list as JSON</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+    <div class="settings-row" id="settings-export-polls">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Export Poll Results</div>
+        <div class="settings-row-desc">Download poll results as JSON</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+    <div class="settings-row" id="settings-export-users">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Export Users</div>
+        <div class="settings-row-desc">Download all user profiles as JSON</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+  </div>
+
+  <!-- Account -->
+  <div class="settings-group">
+    <div class="settings-group-title">Account</div>
+    <div class="settings-row" id="settings-logout">
+      <div class="settings-row-left">
+        <div class="settings-row-label">Log Out</div>
+        <div class="settings-row-desc">Return to the login screen</div>
+      </div>
+      <div class="settings-row-arrow">›</div>
+    </div>
+  </div>
+</div>
+
+<!-- Change PIN Modal -->
+<div class="admin-modal" id="modal-pin">
+  <div class="admin-modal-header">
+    <div class="admin-modal-title">Change PIN</div>
+    <button class="admin-modal-close" id="modal-pin-close">✕</button>
+  </div>
+  <div class="admin-modal-body">
+    <div class="admin-field">
+      <div class="admin-field-label">Current PIN</div>
+      <input
+        type="password"
+        class="admin-field-input"
+        id="pin-current"
+        placeholder="Current PIN"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">New PIN</div>
+      <input
+        type="password"
+        class="admin-field-input"
+        id="pin-new"
+        placeholder="New PIN"
+      />
+    </div>
+    <div class="admin-field">
+      <div class="admin-field-label">Confirm New PIN</div>
+      <input
+        type="password"
+        class="admin-field-input"
+        id="pin-confirm"
+        placeholder="Confirm PIN"
+      />
+    </div>
+    <button class="admin-save-btn" id="save-pin-btn">Update PIN</button>
+  </div>
+</div>
